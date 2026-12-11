@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wojtkiewicz, Stanislaw": {
+      "orcid": "0000-0002-5556-4730"
+    },
+    "Bejm, Karolina": {},
+    "Liebert, Adam": {
+      "orcid": "0000-0003-1643-7568"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.c.5840273.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1364/BOE.448038",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001501",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001501",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1364/boe.10.006296",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "7.28 MB (2 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A single-participant continuous-wave fNIRS recording acquired during visual checkerboard stimulation, released as part of work on lock-in functional near-infrared spectroscopy for measuring the haemodynamic brain response. The data are raw detected light intensities at 750 nm and 850 nm for 32 source-detector combinations, sampled at about 28 Hz with an in-house high-density diffuse optical tomography system. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Recordings were made with an in-house continuous-wave high-density diffuse optical tomography system using LED sources at 750 and 850 nm and avalanche photodiode detectors (8 sources, 4 detectors, 24-bit ADC). The sampling frequency was about 28 Hz. The visual stimulus was an 8 Hz flickering black-and-white round checkerboard, presented as rest followed by 10 epochs of 20 s stimulation and 20 s rest.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "lock-in amplification"
+    },
+    {
+      "term": "visual cortex"
+    },
+    {
+      "term": "haemodynamic response"
+    },
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "checkerboard stimulation"
+    }
+  ],
+  "source_hash": "429c1114d2abfe78ead0ad9d7bb05374407d5de12153545a94838da2c00a062d"
+}
