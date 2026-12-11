@@ -1,0 +1,36 @@
+{
+  "Name": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Wojtkiewicz, Stanislaw",
+    "Bejm, Karolina",
+    "Liebert, Adam"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.c.5840273.v2",
+    "https://opticapublishing.figshare.com/collections/Lock-in_functional_near-infrared_spectroscopy_for_measurement_of_the_haemodynamic_brain_response/5840273",
+    "https://doi.org/10.1364/BOE.448038"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "4918002811",
+      "CodeURL": "https://github.com/nemarDatasets/nm000905/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://opticapublishing.figshare.com/collections/Lock-in_functional_near-infrared_spectroscopy_for_measurement_of_the_haemodynamic_brain_response/5840273",
+      "DOI": "10.6084/m9.figshare.c.5840273.v2",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1364/BOE.448038).",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Ethical approval was obtained from the Commission of Bioethics at Military Institute of Medicine, Poland (permission no.90/WIM/2018) before commencing the study. All volunteers provided a written consent before participation and were treated in accordance with the Declaration of Helsinki. (pmc_html:PMC6913388 (doi:10.1364/boe.10.006296))"
+  ]
+}
