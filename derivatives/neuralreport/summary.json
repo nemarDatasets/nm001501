@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
+  "modality": "nirs",
+  "n_subjects": 1,
+  "n_recordings": 1,
+  "recording_hours": 0.142076
+}
