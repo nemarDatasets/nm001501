@@ -29,7 +29,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1364/BOE.448038).",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "Ethical approval was obtained from the Commission of Bioethics at Military Institute of Medicine, Poland (permission no.90/WIM/2018) before commencing the study. All volunteers provided a written consent before participation and were treated in accordance with the Declaration of Helsinki. (pmc_html:PMC6913388 (doi:10.1364/boe.10.006296))"
   ]
