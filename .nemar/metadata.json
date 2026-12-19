@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
-  "description": "A single-participant continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex to a flickering checkerboard stimulus. Data were acquired with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors at 750 and 850 nm. The dataset supports lock-in amplification approaches to fNIRS and is provided in BIDS-NIRS format as SNIRF with raw light-intensity channels.",
-  "methods_description": "Raw CW light intensity was recorded at 750 and 850 nm for 32 source-detector combinations (8 sources, 4 detectors) at about 28 Hz. The visual stimulus was an 8 Hz flickering black and white checkerboard, presented as 30 s or more of rest followed by 10 epochs of 20 s stimulation and 20 s rest. Signals were digitised with a 24-bit ADC. The release tables were converted to SNIRF without filtering or resampling.",
+  "description": "A single-participant continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex during flickering checkerboard stimulation. Data were acquired with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors at 750 and 850 nm, and were intended for lock-in amplification analysis. The release contains raw light-intensity data for 32 source-detector combinations, converted to BIDS-NIRS (SNIRF) from the public figshare deposit.",
+  "methods_description": "Measurements used an in-house high-density diffuse optical tomography system with LED light sources at 750 and 850 nm and avalanche photodiode detectors (8 sources, 4 detectors), sampled at about 28 Hz. Visual stimulation was an 8 Hz flickering black-and-white checkerboard, with at least 30 s of rest followed by 10 epochs of 40 s (20 s stimulation, 20 s rest).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "lock-in amplification"
@@ -33,9 +35,6 @@
     },
     {
       "term": "diffuse optical tomography"
-    },
-    {
-      "term": "checkerboard stimulation"
     }
   ],
   "related_identifiers": [
@@ -78,7 +77,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "429c1114d2abfe78ead0ad9d7bb05374407d5de12153545a94838da2c00a062d"
+  "source_hash": "aff6108aef4016c5e509658cca4daa232ddb5322d8fc84b53fa22273d0131638"
 }
