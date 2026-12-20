@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
-  "description": "A single-participant continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex during flickering checkerboard stimulation. Data were acquired with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors at 750 and 850 nm, and were intended for lock-in amplification analysis. The release contains raw light-intensity data for 32 source-detector combinations, converted to BIDS-NIRS (SNIRF) from the public figshare deposit.",
-  "methods_description": "Measurements used an in-house high-density diffuse optical tomography system with LED light sources at 750 and 850 nm and avalanche photodiode detectors (8 sources, 4 detectors), sampled at about 28 Hz. Visual stimulation was an 8 Hz flickering black-and-white checkerboard, with at least 30 s of rest followed by 10 epochs of 40 s (20 s stimulation, 20 s rest).",
+  "description": "This dataset contains a continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex to a flickering checkerboard stimulus. It was acquired with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors, with 32 source-detector combinations at 750 and 850 nm. The data support lock-in amplification approaches to fNIRS. This BIDS-NIRS (SNIRF) copy holds one recording from one volunteer of the six measured in the original release. The copy contains no events or stimulus timing (the synchronisation signals are not released) and no optode positions; optodes are listed with n/a coordinates.",
+  "methods_description": "Raw detected light intensities were recorded at 750 nm and 850 nm with an in-house CW high-density diffuse optical tomography system (8 sources, 4 detectors) at about 28 Hz. The visual stimulus was an 8 Hz flickering black and white checkerboard. The protocol was at least 30 s of rest followed by 10 epochs of 40 s, each with 20 s of stimulation and 20 s of rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,8 +21,7 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "lock-in amplification"
@@ -35,6 +34,15 @@
     },
     {
       "term": "diffuse optical tomography"
+    },
+    {
+      "term": "checkerboard stimulation"
+    },
+    {
+      "term": "continuous-wave NIRS"
+    },
+    {
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -80,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "aff6108aef4016c5e509658cca4daa232ddb5322d8fc84b53fa22273d0131638"
+  "source_hash": "e20d5d98a3d49d9688cdf621b7025ecca2cdf1b0a3fda93bca92be337fef5282"
 }
