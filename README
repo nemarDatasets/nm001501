@@ -88,14 +88,14 @@ Acquisition facts that the recording files do not state, with where each value c
 - Intensities are in ADC units as stated by the script ('in the ADC units (from 0 to 16777216)'), but the values reach 2.10e8 (750 nm) and 6.10e8 (850 nm), above the stated 24-bit range: converted as released.
 - One of the six volunteers of the paper is released.
 
-## Source data, code and quality checks (version 1.0.1)
+## Release contents
 
+This release contains the converted BIDS-NIRS recording for `sub-01` (`sub-01/nirs/`), root metadata (`dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README`, `LICENSE`), and automated quality-control summaries under `derivatives/neuralreport/`. No separate conversion scripts or raw source archives are bundled; original files remain available at https://doi.org/10.6084/m9.figshare.c.5840273.v2.
 
 ## Paper and verification
 
 - Repository record: Wojtkiewicz, Stanislaw (first author) (2022). Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response. https://doi.org/10.6084/m9.figshare.c.5840273.v2
 - Association with this dataset: no-paper (data statement: only the figshare collection record and its supplement (the Biomed Opt Express article was not fetched) / deposit ReferencesAndLinks doi 10.6084 [...]; N: supplement: in-vivo data from a healthy volunteer under visual stimulation / deposit 1 sub-* folder, 1 recording; authors: Wojtkiewicz S, Bejm K, Liebert A / deposit same three authors).
-- Checked against this deposit at commit 0b4bbfa30281 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (1): participants.n (1).
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
