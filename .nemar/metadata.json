@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
-  "description": "This dataset contains a continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex to a flickering checkerboard stimulus. It was acquired with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors, with 32 source-detector combinations at 750 and 850 nm. The data support lock-in amplification approaches to fNIRS. This BIDS-NIRS (SNIRF) copy holds one recording from one volunteer of the six measured in the original release. The copy contains no events or stimulus timing (the synchronisation signals are not released) and no optode positions; optodes are listed with n/a coordinates.",
-  "methods_description": "Raw detected light intensities were recorded at 750 nm and 850 nm with an in-house CW high-density diffuse optical tomography system (8 sources, 4 detectors) at about 28 Hz. The visual stimulus was an 8 Hz flickering black and white checkerboard. The protocol was at least 30 s of rest followed by 10 epochs of 40 s, each with 20 s of stimulation and 20 s of rest.",
+  "description": "This dataset contains a continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the human visual cortex during checkerboard stimulation. It was acquired with a lock-in amplification approach on an in-house high-density diffuse optical tomography system. The BIDS-NIRS (SNIRF) conversion holds one participant's recording, with 32 source-detector combinations at 750 and 850 nm sampled at about 28 Hz.",
+  "methods_description": "Recordings were made with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors. Two wavelengths (750 and 850 nm) were combined through bifurcated fibre bundles. Detected light intensity was sampled at about 28 Hz for 8 sources and 4 detectors during visual checkerboard stimulation. Raw intensities were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,11 +17,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "fNIRS"
     },
     {
       "term": "lock-in amplification"
@@ -37,12 +36,6 @@
     },
     {
       "term": "checkerboard stimulation"
-    },
-    {
-      "term": "continuous-wave NIRS"
-    },
-    {
-      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -88,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e20d5d98a3d49d9688cdf621b7025ecca2cdf1b0a3fda93bca92be337fef5282"
+  "source_hash": "86f129b2aa52dd1b932b963bfb231a00a3c941975d3d32b517507dfd4ae96ad1"
 }
