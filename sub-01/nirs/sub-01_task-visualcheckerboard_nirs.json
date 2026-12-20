@@ -22,7 +22,7 @@
     "sampling_frequency": {
       "Value": 28.02691,
       "Confidence": "stated",
-      "Source": "lock_in_in_vivo_data_published.mat: Fm (R6/logs/g3c-e-insp1-d.log); 19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
+      "Source": "lock_in_in_vivo_data_published.mat: Fm; 19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
       "Quote": "Fm 28.027 (script: 'Fm - in Hz, sampling frequency')",
       "Note": "paper: 'The measurement frequency for the setup as in Fig. 4 (all pairs) was set to 28 Hz.' The time axis is sample index / Fm"
     },
@@ -37,12 +37,12 @@
       "Confidence": "stated",
       "Source": "19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
       "Quote": "detected intensity @750nm, sampled @Fm by 24-bit ADC converted, in the ADC units (from 0 to 16777216)",
-      "Note": "values 9.4e5-2.1e8 (750 nm) and 2.2e6-6.1e8 (850 nm), no zeros or NaN (R6/logs/g3c-e-insp2-d.log)"
+      "Note": "values 9.4e5-2.1e8 (750 nm) and 2.2e6-6.1e8 (850 nm), no zeros or NaN"
     },
     "layout": {
       "Value": "MATLAB v7.3 arrays amplitude_750 / amplitude_850, detector (4) x source (8) x time (14335)",
       "Confidence": "stated",
-      "Source": "19166456/analyse_lockin_in_vivo_published.m (release, header comment); R6/logs/g3c-e-insp1-d.log",
+      "Source": "19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
       "Quote": "1st dimension - detector number / 2nd dimension - source number / 3rd dimension - time; HDF5 shapes (14335, 8, 4)",
       "Note": "paper text says '4 sources x 8 detectors x 2 wavelengths'; the release script and the array say 8 sources and 4 detectors; the release is followed"
     }

@@ -1,3 +1,6 @@
+1.0.3	2026-12-20
+  - README: stated sampling frequency as 28.03 Hz (28.0269 Hz), channel count per recording (64), and BIDS conversion wording; added Directory layout section; removed internal pipeline log paths from the provenance table.
+
 1.0.2	2026-12-20
   - Removed dangling references to absent code/paper_match files in README and documented exact release contents.
   - Removed private nm000905 CodeURL from GeneratedBy, pinned SourceDatasets Version to 2 matching Figshare v2 DOI, and wrote official CC-BY-4.0 LICENSE.
