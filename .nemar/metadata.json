@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
-  "description": "A single-participant functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex to a checkerboard stimulus, acquired with an in-house high-density diffuse optical tomography system. It accompanies the lock-in fNIRS method, in which lock-in amplification is used to measure the haemodynamic brain response. The data are continuous-wave light-intensity signals at 750 and 850 nm, 32 source-detector combinations, sampled at about 28 Hz and converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave measurements were made with an in-house high-density diffuse optical tomography system with LED sources and avalanche photodiode detectors. Two wavelengths (750 and 850 nm) were used, with 8 sources and 4 detectors, sampled at about 28 Hz. Participants viewed a visual checkerboard stimulus. Raw detected intensities were converted to SNIRF without filtering or resampling.",
+  "description": "A single-participant functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the visual cortex to a checkerboard stimulus, acquired with an in-house high-density diffuse optical tomography system. The data support lock-in amplification for fNIRS and comprise continuous-wave light intensity at 750 and 850 nm across 32 source-detector combinations, sampled at about 28 Hz. This is a signal-preserving BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an in-house high-density diffuse optical tomography system using LED sources at 750 and 850 nm and avalanche photodiode detectors. Eight sources and four detectors gave 32 source-detector combinations, sampled at 28.03 Hz, during visual checkerboard stimulation of the visual cortex. Raw detected intensities were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,23 +17,19 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "fNIRS"
     },
     {
       "term": "lock-in amplification"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "haemodynamic response"
     },
     {
-      "term": "haemodynamic response"
+      "term": "visual cortex"
     },
     {
       "term": "diffuse optical tomography"
@@ -82,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "79f093ea359bcc0771af426a0fde85c344e744ac2627606dbc0350a687aeec8f"
+  "source_hash": "9c2da00e9c9a46993e0e4d5a3287a15d10664ed8aaff2183f450972153856018"
 }
