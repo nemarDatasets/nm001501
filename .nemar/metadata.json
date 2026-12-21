@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
-  "description": "A single-participant continuous-wave fNIRS recording acquired during visual checkerboard stimulation, released with a paper on lock-in functional near-infrared spectroscopy for measuring the haemodynamic brain response. Recordings were made with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors at 750 and 850 nm. The data comprise 64 raw light-intensity channels (32 source-detector pairs x 2 wavelengths) sampled at about 28 Hz, converted to BIDS-NIRS (SNIRF) without altering the signal.",
-  "methods_description": "In-vivo visual cortex stimulation with a checkerboard paradigm, measured using an in-house CW high-density diffuse optical tomography system with LED sources (750 and 850 nm) and avalanche photodiode detectors. Raw intensities were sampled at 28.03 Hz by a 24-bit ADC. Source and detector numbering follows the original release.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave functional near-infrared spectroscopy recording acquired with a lock-in amplification approach for measuring the haemodynamic response of the visual cortex. The deposit contains one participant and one SNIRF recording from a visual checkerboard task, with 64 raw light-intensity channels (32 source-detector pairs at 750 and 850 nm) sampled at about 28 Hz. It is a signal-preserving conversion of a public figshare release accompanying a Biomedical Optics Express paper.",
+  "methods_description": "Data were recorded with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors, with 24-bit ADC sampling at about 28.03 Hz at wavelengths of 750 and 850 nm. Participants viewed a visual checkerboard stimulus for visual cortex stimulation. Raw intensity tables were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,7 @@
       "term": "diffuse optical tomography"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "checkerboard stimulation"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "800d66d561b2116124f9b38c043ded640800d25d8a51ecdc9aabc0b1b1fcd008"
+  "source_hash": "c02b0da2570230d7c84fd4ae9c2d38b7a5ccbb2e6b72e6b1483e8e9498ccf2b1"
 }
