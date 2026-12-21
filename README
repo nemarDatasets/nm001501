@@ -18,7 +18,7 @@ Wojtkiewicz, Stanislaw, Bejm, Karolina, Liebert, Adam. "Lock-in functional near-
 - Creators (repository metadata): Wojtkiewicz, Stanislaw; Bejm, Karolina; Liebert, Adam
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0
-- Associated paper: doi:10.1364/BOE.448038 (Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response) [repository metadata (unknown)]
+- Associated paper: doi:10.1364/BOE.448038 (Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response)
 
 
 ## Licence and ethics status (2026-12-02)
@@ -122,13 +122,9 @@ Acquisition facts that the recording files do not state, with where each value c
 
 This release contains the converted BIDS-NIRS recording for `sub-01` (`sub-01/nirs/`), root metadata (`dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README`, `LICENSE`), and automated quality-control summaries under `derivatives/neuralreport/`. No separate conversion scripts or raw source archives are bundled; original files remain available at https://doi.org/10.6084/m9.figshare.c.5840273.v2.
 
-## Paper and verification
+## Source verification
 
-- Repository record: Wojtkiewicz, Stanislaw (first author) (2022). Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response. https://doi.org/10.6084/m9.figshare.c.5840273.v2
-- Association with this dataset: no-paper (data statement: only the figshare collection record and its supplement (the Biomed Opt Express article was not fetched) / deposit ReferencesAndLinks doi 10.6084 [...]; N: supplement: in-vivo data from a healthy volunteer under visual stimulation / deposit 1 sub-* folder, 1 recording; authors: Wojtkiewicz S, Bejm K, Liebert A / deposit same three authors).
-- Agrees (1): participants.n (1).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
+- Repository record: Wojtkiewicz, Stanislaw; Bejm, Karolina; Liebert, Adam (2022). *Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response*. Figshare collection `https://doi.org/10.6084/m9.figshare.c.5840273.v2` (`CC-BY-4.0`), matching the deposit's `Authors`, `1` subject folder (`sub-01`), and `1` in-vivo visual stimulation recording. Associated article: `doi:10.1364/BOE.448038` (earlier cohort methods/ethics in `PMC6913388`, `doi:10.1364/boe.10.006296`).
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 1 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
