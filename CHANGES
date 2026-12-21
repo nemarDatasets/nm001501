@@ -1,3 +1,6 @@
+1.0.5	2026-12-21
+  - Removed internal FactsProvenance blocks from all *_nirs.json sidecars (1 files) and bumped Version to 1.0.5.
+
 1.0.4	2026-12-21
   - README: cleaned automated repository verification boilerplate (removed `[repository metadata (unknown)]` and `[...]`), bumped Version to 1.0.4.
 

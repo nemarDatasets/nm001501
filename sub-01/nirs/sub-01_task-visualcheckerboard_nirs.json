@@ -8,44 +8,5 @@
   "RecordingType": "continuous",
   "Manufacturer": "in-house (authors' laboratory)",
   "ManufacturersModelName": "in-house high-density diffuse optical tomography system (avalanche photodiode detectors, LED sources)",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        750.0,
-        850.0
-      ],
-      "Confidence": "stated",
-      "Source": "19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
-      "Quote": "amplitude_750 - detected intensity @750nm ... amplitude_850 - detected intensity @850nm",
-      "Note": "paper: 'Source points combine two wavelengths of 750 nm and 850 nm using a bifurcated bundle of optical fibres.'"
-    },
-    "sampling_frequency": {
-      "Value": 28.02691,
-      "Confidence": "stated",
-      "Source": "lock_in_in_vivo_data_published.mat: Fm; 19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
-      "Quote": "Fm 28.027 (script: 'Fm - in Hz, sampling frequency')",
-      "Note": "paper: 'The measurement frequency for the setup as in Fig. 4 (all pairs) was set to 28 Hz.' The time axis is sample index / Fm"
-    },
-    "device": {
-      "Value": "in-house high-density diffuse optical tomography system (CW, LED sources, avalanche photodiode detectors)",
-      "Confidence": "paper",
-      "Source": "https://doi.org/10.1364/BOE.448038 (PMC9045899, Section 2.4 Testing methods > In-vivo visual cortex stimulation)",
-      "Quote": "The high-density diffuse optical tomography measurement system is in-house developed and capable of high dynamic range measurements (up to 7 orders of magnitude). This is enabled by in-house developed avalanche photodiode detection and LED light source modules."
-    },
-    "channel_kinds": {
-      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) per source-detector combination and wavelength",
-      "Confidence": "stated",
-      "Source": "19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
-      "Quote": "detected intensity @750nm, sampled @Fm by 24-bit ADC converted, in the ADC units (from 0 to 16777216)",
-      "Note": "values 9.4e5-2.1e8 (750 nm) and 2.2e6-6.1e8 (850 nm), no zeros or NaN"
-    },
-    "layout": {
-      "Value": "MATLAB v7.3 arrays amplitude_750 / amplitude_850, detector (4) x source (8) x time (14335)",
-      "Confidence": "stated",
-      "Source": "19166456/analyse_lockin_in_vivo_published.m (release, header comment)",
-      "Quote": "1st dimension - detector number / 2nd dimension - source number / 3rd dimension - time; HDF5 shapes (14335, 8, 4)",
-      "Note": "paper text says '4 sources x 8 detectors x 2 wavelengths'; the release script and the array say 8 sources and 4 detectors; the release is followed"
-    }
-  },
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
