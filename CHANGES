@@ -1,5 +1,6 @@
 1.0.6	2026-12-21
   - Scrubbed internal provenance and repository identifiers from CHANGES; bumped Version to 1.0.6.
+  - 2026-12-21: Attributed the EthicsApprovals and README ethics statement to the 2019 study (PMC6913388), noted that the 2022 article (PMC9045899) gives no separate ethics statement, and reworded the 1.0.0 entry to say where EthicsApprovals came from.
 
 1.0.5	2026-12-21
   - Removed internal provenance metadata from *_nirs.json sidecar (1 file) and bumped Version to 1.0.5.
