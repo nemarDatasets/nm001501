@@ -1,5 +1,8 @@
+1.0.6	2026-12-21
+  - Scrubbed internal provenance and repository identifiers from CHANGES; bumped Version to 1.0.6.
+
 1.0.5	2026-12-21
-  - Removed internal FactsProvenance blocks from all *_nirs.json sidecars (1 files) and bumped Version to 1.0.5.
+  - Removed internal provenance metadata from *_nirs.json sidecar (1 file) and bumped Version to 1.0.5.
 
 1.0.4	2026-12-21
   - README: cleaned automated repository verification boilerplate (removed `[repository metadata (unknown)]` and `[...]`), bumped Version to 1.0.4.
@@ -9,7 +12,7 @@
 
 1.0.2	2026-12-20
   - Removed dangling references to absent code/paper_match files in README and documented exact release contents.
-  - Removed private nm000905 CodeURL from GeneratedBy, pinned SourceDatasets Version to 2 matching Figshare v2 DOI, and wrote official CC-BY-4.0 LICENSE.
+  - Removed invalid CodeURL from GeneratedBy, pinned SourceDatasets Version to 2 matching Figshare v2 DOI, and wrote official CC-BY-4.0 LICENSE.
 
 1.0.1	2026-12-19
   - Remove run instructions for absent code/processing and code/qc directories.
