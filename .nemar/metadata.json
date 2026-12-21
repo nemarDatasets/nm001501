@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lock-in functional near-infrared spectroscopy for measurement of the haemodynamic brain response",
-  "description": "This dataset contains a continuous-wave functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic response of the human visual cortex during checkerboard stimulation. It was acquired with a lock-in amplification approach on an in-house high-density diffuse optical tomography system. The BIDS-NIRS (SNIRF) conversion holds one participant's recording, with 32 source-detector combinations at 750 and 850 nm sampled at about 28 Hz.",
-  "methods_description": "Recordings were made with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors. Two wavelengths (750 and 850 nm) were combined through bifurcated fibre bundles. Detected light intensity was sampled at about 28 Hz for 8 sources and 4 detectors during visual checkerboard stimulation. Raw intensities were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
+  "description": "A single-participant functional near-infrared spectroscopy (fNIRS) recording of the haemodynamic visual cortex response to a checkerboard stimulus, acquired with a lock-in measurement approach. The recording was made with an in-house high-density diffuse optical tomography system using LED sources and avalanche photodiode detectors at 750 and 850 nm, with 32 source-detector combinations sampled at about 28 Hz. It is a signal-preserving BIDS-NIRS (SNIRF) conversion of a public figshare release accompanying the Biomedical Optics Express paper.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an in-house high-density diffuse optical tomography system (LED sources, avalanche photodiode detectors, 24-bit ADC) at two wavelengths (750 and 850 nm). It had 8 sources and 4 detectors, giving 32 source-detector combinations and 64 channels, sampled at 28.03 Hz during visual checkerboard stimulation. Lock-in amplification was used for the measurement. Raw detected intensities were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,25 +17,27 @@
   },
   "keywords": [
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "lock-in amplification"
     },
     {
-      "term": "visual cortex"
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
     },
     {
       "term": "haemodynamic response"
     },
     {
       "term": "diffuse optical tomography"
-    },
-    {
-      "term": "checkerboard stimulation"
     }
   ],
   "related_identifiers": [
@@ -81,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "86f129b2aa52dd1b932b963bfb231a00a3c941975d3d32b517507dfd4ae96ad1"
+  "source_hash": "91b6ee1671397f198ef7e3d8de790c168f2caaeb8b0b244369d3b0c3592451d3"
 }
