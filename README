@@ -24,7 +24,7 @@ Wojtkiewicz, Stanislaw, Bejm, Karolina, Liebert, Adam. "Lock-in functional near-
 ## Licence and ethics status (2026-12-02)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethical approval was obtained from the Commission of Bioethics at Military Institute of Medicine, Poland (permission no.90/WIM/2018) before commencing the study. All volunteers provided a written consent before participation and were treated in accordance with the Declaration of Helsinki. (pmc_html:PMC6913388 (doi:10.1364/boe.10.006296)).
+- Ethics approvals recorded in dataset_description.json: the approval and consent statement of the earlier study Bejm et al. (2019, doi:10.1364/BOE.10.006296, PMC6913388): "Ethical approval was obtained from the Commission of Bioethics at Military Institute of Medicine, Poland (permission no.90/WIM/2018) before commencing the study. All volunteers provided a written consent before participation and were treated in accordance with the Declaration of Helsinki." The associated 2022 article (doi:10.1364/BOE.448038, PMC9045899) states that its in-vivo data were collected on six healthy volunteers following protocols adopted from that earlier study and gives no separate ethics statement; neither article states that the 2019 approval covers these recordings.
 
 
 ## At a glance
